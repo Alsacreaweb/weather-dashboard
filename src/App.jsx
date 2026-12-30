@@ -1,14 +1,9 @@
 import './App.css';
-import React, { Suspense } from 'react';
-import Weather from './Weather';
-import SkeletonLoader from './SkeletonLoader';
+import React from 'react';
+import Dashboard from './Dashboard';
 
 function App() {
-    return (
-        <Suspense fallback={<SkeletonLoader />}>
-            <Weather />
-        </Suspense>
-    );
+    return <Dashboard />;
 }
 
 export default App;
